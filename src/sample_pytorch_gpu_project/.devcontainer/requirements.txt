@@ -1,5 +1,5 @@
-torch==2.7.0
-torchvision==0.22.0
+torch==2.8.0
+torchvision==0.23.0
 # the below are used by AML, can be deleted if not using AML
 mlflow==2.21.3
 azureml-mlflow==1.60.0
